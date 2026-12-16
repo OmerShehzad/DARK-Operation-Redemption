@@ -1,190 +1,305 @@
 # DARK: Operation Redemption
 
-### Tactical First-Person Shooter for Android
-
-![Unity](https://img.shields.io/badge/Unity-2017.4.38f1-black?logo=unity)
-![C#](https://img.shields.io/badge/C%23-Programming-512BD4)
-![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android)
+![Unity](https://img.shields.io/badge/Unity-2017.4.38f1-black)
+![C Sharp](https://img.shields.io/badge/Language-C%23-512BD4)
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84)
 ![Genre](https://img.shields.io/badge/Genre-Tactical%20FPS-orange)
 ![Campaign](https://img.shields.io/badge/Campaign-5%20Missions-blue)
-![Status](https://img.shields.io/badge/Status-Playable-success)
+![Release](https://img.shields.io/badge/Release-v1.0.0-green)
 
-**Software Engineering Portfolio Series | Umar Shehzad**
+**A tactical first-person shooter for Android developed using Unity and C#, recovered and modernized in December 2026.**
+
+Developed by **Umar Shehzad**
+
+---
+
+## Official Cinematic Gameplay Trailer
+
+[![DARK Operation Redemption — Watch Official Trailer](Media/Trailer_Preview.jpg)](https://github.com/OmerShehzad/DARK-Operation-Redemption/releases/download/v1.0.0/DARK_Operation_Redemption_Trailer_Pro.mp4)
+
+**[▶ Watch or Download the Official Cinematic Trailer](https://github.com/OmerShehzad/DARK-Operation-Redemption/releases/download/v1.0.0/DARK_Operation_Redemption_Trailer_Pro.mp4)**
+
+[Official Project Release v1.0.0](https://github.com/OmerShehzad/DARK-Operation-Redemption/releases/tag/v1.0.0)
+
+---
 
 ## Project Overview
 
-DARK: Operation Redemption is a single-player tactical first-person shooter developed using Unity and C# for Android devices.
+DARK: Operation Redemption is a single-player tactical first-person shooter featuring a five-mission campaign, multiple combat environments, configurable enemy behaviour and a diverse weapon inventory.
 
-The project combines mission-based gameplay, multiple combat systems, rule-based enemy artificial intelligence, mobile touch controls and persistent campaign progression.
-
-The December 2026 modernization focused on legacy software recovery, gameplay improvements, interface redesign, difficulty management and Android deployment.
+The December 2026 modernization focused on recovering the original Unity project, improving gameplay functionality, redesigning the mobile user interface, introducing persistent campaign progression and documenting the underlying software engineering implementation.
 
 ## Key Features
 
 - Five interconnected campaign missions.
-- Nine weapon options, including ranged and melee weapons.
+- Nine selectable weapons.
 - Rule-based enemy artificial intelligence.
-- Enemy detection and burst-firing behaviour.
 - Easy, Normal and Expert difficulty modes.
-- Persistent campaign progression.
-- Dynamic mission objectives and radar guidance.
-- Limited ammunition and weapon reloading.
-- Tactical mobile gameplay HUD.
-- Visual weapon inventory.
-- Touch-based movement and combat controls.
-- Persistent volume and difficulty settings.
+- Persistent mission completion and unlocking.
+- Modernized tactical gameplay HUD.
+- Mobile joystick and touch controls.
+- Weapon inventory and ammunition indicators.
+- Dynamic mission objectives.
+- Mission elapsed-time tracking.
+- Pause and exit confirmation interfaces.
+- Custom Unity Editor automation tools.
+- Physical Android device demonstration.
 
-## Official Gameplay Trailer
+---
 
-The professional cinematic trailer showcases actual gameplay, weapon variety, combat mechanics, mission environments and the modernized interface.
+## Gameplay Showcase
 
-The trailer will be available through the repository's Releases section.
+| Weapon Inventory | Mission 03 Gameplay |
+|---|---|
+| ![Weapon Inventory](Screenshots/Gameplay/Weapon_Inventory.webp) | ![Mission 03](Screenshots/Gameplay/Mission_03_Gameplay.webp) |
+
+The gameplay interface combines mission objectives, radar, elapsed time, ammunition information, health indicators and mobile touch controls.
+
+## User Interface Showcase
+
+| Main Menu | Difficulty Settings |
+|---|---|
+| ![Main Menu](Screenshots/Interface/Main_Menu.webp) | ![Difficulty Settings](Screenshots/Interface/Difficulty_Settings.webp) |
+
+| Mission Selection | Pause Menu |
+|---|---|
+| ![Mission Selection](Screenshots/Interface/Mission_Selection.webp) | ![Pause Menu](Screenshots/Interface/Pause_Menu.webp) |
+
+### Exit Confirmation
+
+![Exit Confirmation](Screenshots/Interface/Exit_Confirmation.webp)
+
+The redesigned interface uses a charcoal-and-orange tactical visual system, consistent information hierarchy and visible campaign progression indicators.
+
+All seven interface and gameplay images are actual Android device captures.
+
+---
 
 ## Campaign Missions
 
 | Mission | Environment | Objective |
 |---|---|---|
-| 01 — The Mysterious Man | ![Mission 01](Screenshots/Missions/Mission01.png) | Explore the jungle and locate the mysterious man. |
-| 02 — Enemy Territory | ![Mission 02](Screenshots/Missions/Mission02.png) | Eliminate hostile NPCs and meet your contact. |
-| 03 — Finding Father | ![Mission 03](Screenshots/Missions/Mission03.png) | Complete the combat objectives and locate your father. |
-| 04 — Eliminate the Threat | ![Mission 04](Screenshots/Missions/Mission04.png) | Clear the battlefield of hostile NPCs. |
-| 05 — The Civilian | ![Mission 05](Screenshots/Missions/Mission05.png) | Secure the village and reach the civilian. |
+| 01 — The Mysterious Man | ![Mission 01](Screenshots/Missions/Mission01.png) | Locate the mysterious man and follow mission instructions. |
+| 02 — Enemy Territory | ![Mission 02](Screenshots/Missions/Mission02.png) | Eliminate hostile enemies and meet the contact. |
+| 03 — Finding Father | ![Mission 03](Screenshots/Missions/Mission03.png) | Eliminate hostile enemies and locate the father. |
+| 04 — Eliminate the Threat | ![Mission 04](Screenshots/Missions/Mission04.png) | Eliminate all designated enemies. |
+| 05 — The Civilian | ![Mission 05](Screenshots/Missions/Mission05.png) | Eliminate hostile enemies and locate the civilian. |
 
-*Mission environment illustrations were prepared from game captures for the mission selection interface.*
+Mission environment thumbnails are presentation artwork derived from gameplay environments and are distinct from the actual Android device captures.
 
 ## Weapon System
 
-| Category | Weapons |
+| Weapon | Category |
 |---|---|
-| Assault rifles | AK47, M4 |
-| Submachine gun | MP5 |
-| Sidearm | Pistol |
-| Close-range firearm | Shotgun |
-| Precision weapon | Sniper rifle |
-| Archery | Bow |
-| Melee weapons | Knife, Katana |
+| AK47 | Assault rifle |
+| M4 | Assault rifle |
+| MP5 | Submachine gun |
+| Pistol | Sidearm |
+| Shotgun | Close-range firearm |
+| Sniper Rifle | Precision firearm |
+| Bow | Archery |
+| Knife | Melee |
+| Katana | Melee |
 
-The weapon system supports selection, switching, ammunition management and weapon-specific gameplay mechanics.
+---
+
+## Software Architecture
+
+The project uses Unity's component-based architecture, combining custom C# components with inherited gameplay frameworks and Unity engine services.
+
+### Conceptual System Architecture
+
+```mermaid
+flowchart TD
+    P[Player] --> UI[Mobile User Interface]
+    UI --> MM[Main Menu]
+    MM --> MS[Mission Selection]
+    MS --> GC[Gameplay Controllers]
+    GC --> HUD[Gameplay HUD]
+    GC --> AI[Rule-Based NPC AI]
+    GC --> WS[Weapon System]
+    GC --> OBJ[Mission Objectives]
+    DM[Difficulty Manager] --> AI
+    OBJ --> CP[Campaign Progress Manager]
+    CP --> PP[PlayerPrefs Storage]
+    PP --> MS
+    ET[Unity Editor Automation] -. Development Tools .-> UI
+```
+
+### Campaign Progression
+
+```mermaid
+flowchart LR
+    M1[Mission 01] --> M2[Mission 02]
+    M2 --> M3[Mission 03]
+    M3 --> M4[Mission 04]
+    M4 --> M5[Mission 05]
+    M5 --> C[Campaign Completed]
+```
+
+Mission completion is stored through persistent campaign state, allowing previously completed missions and unlocked stages to remain accessible.
+
+### Difficulty Management
+
+```mermaid
+flowchart TD
+    S[Settings Interface] --> D[DarkDifficultyManager]
+    D --> E[Easy]
+    D --> N[Normal]
+    D --> X[Expert]
+    E --> B[NPC Behaviour Configuration]
+    N --> B
+    X --> B
+    D --> P[Persistent Preferences]
+```
+
+The difficulty system defines configurable gameplay parameters. The enemy behaviour system is rule-based rather than machine-learning-based.
+
+These diagrams represent conceptual subsystem relationships. Detailed architectural analysis is available in the technical project report.
+
+---
 
 ## Technology Stack
 
 | Technology | Application |
 |---|---|
-| Unity 2017.4.38f1 | Game development engine |
-| C# | Application and gameplay programming |
-| RFPSP | Inherited FPS framework |
-| Control Freak 2 | Mobile input controls |
-| Unity UI | Interface development |
-| Unity Physics | Collision and gameplay interactions |
-| PlayerPrefs | Persistent settings and campaign data |
-| IL2CPP | Android compilation |
-| Android SDK | Application deployment |
-| ADB | Physical device testing |
-| APK Signer | Package signing and verification |
-
-## System Architecture
-
-The application uses Unity's component-based architecture to integrate the following major subsystems:
-
-```mermaid
-flowchart TD
-    A[Main Menu] --> B[Mission Selection]
-    A --> C[Difficulty and Settings]
-    B --> D[Gameplay Controller]
-    D --> E[Player Controller]
-    D --> F[Weapon System]
-    D --> G[Enemy AI]
-    D --> H[Mission Objectives]
-    D --> I[Gameplay HUD]
-    H --> J[Campaign Progression]
-    C --> K[PlayerPrefs]
-    J --> K
-    C --> G
-```
-
-This diagram presents a conceptual overview of the main application components. Detailed implementation analysis is available in the technical report.
-
-## Enemy Artificial Intelligence
-
-The game implements rule-based NPC behaviour, including target detection, visibility checks, movement, engagement and attacks.
-
-The modernization introduced improved enemy responsiveness, configurable combat behaviour and reduced damage according to the selected difficulty.
-
-### Difficulty Modes
-
-| Easy | Normal | Expert |
-|---|---|---|
-| Forgiving combat | Balanced gameplay | More aggressive enemies |
-| Reduced damage | Moderate damage | Increased damage |
-| Slower attacks | Standard attacks | Faster attacks |
-
-Difficulty selection is stored between application sessions.
+| Unity 2017.4.38f1 | Game engine |
+| C# | Runtime components and development tools |
+| Unity UI | Mobile interface development |
+| UnityEditor API | Custom development automation |
+| RFPSP | Inherited FPS gameplay framework |
+| Control Freak 2 | Mobile touch input |
+| PlayerPrefs | Persistent application state |
+| Android SDK | Android development and deployment |
+| ADB | Physical device deployment and diagnostics |
+| Git and GitHub | Version control and publication |
 
 ## Software Engineering Contributions
 
-The modernization involved:
+The modernization addressed several areas of the recovered project:
 
-- Legacy Unity project recovery.
-- Script and asset integration.
-- Environment collision debugging.
-- Enemy AI improvements.
-- Weapon and ammunition balancing.
-- Custom tactical interface development.
-- Persistent campaign progression.
-- Difficulty management integration.
-- Android compilation and deployment.
-- APK signing and verification.
-- Physical device validation.
-- Technical documentation and architectural analysis.
+- Campaign state management and mission unlocking.
+- Persistent progression and settings.
+- Automated construction of Unity user interfaces.
+- Tactical HUD modernization.
+- Configurable difficulty management.
+- Gameplay timer implementation.
+- Mission environment screenshot capture.
+- Collision and environmental corrections.
+- Android build recovery and signing.
+- Technical documentation and evidence collection.
 
-## Technical Documentation
+## Custom C# Implementation
 
-The comprehensive 63-page technical project report documents the design, implementation, architecture and modernization of DARK: Operation Redemption.
+This repository contains 15 selected custom C# scripts, including six Unity Editor tools.
 
-**[Read the Complete Technical Project Report (PDF)](Documentation/DARK_Operation_Redemption_Technical_Project_Report.pdf)**
+| Module | Scripts | Responsibility |
+|---|---:|---|
+| [Campaign](Source/Campaign/) | 1 | Persistent campaign progression |
+| [Difficulty](Source/Difficulty/) | 1 | Configurable difficulty settings |
+| [Interface](Source/Interface/) | 5 | Runtime interface management |
+| [Gameplay](Source/Gameplay/) | 2 | Gameplay utilities |
+| [Editor](Source/Editor/) | 6 | Automated interface development |
+| **Total** | **15** | **Selected custom implementation** |
 
-The report covers:
+[Explore the Complete Source Code Documentation](Source/README.md)
+
+The selected source files demonstrate the modernization implementation. They do not constitute a complete independently buildable Unity project.
+
+---
+
+## Technical Project Report
+
+The comprehensive technical report documents the design, architecture, development, recovery, implementation and testing of DARK: Operation Redemption.
+
+Topics include:
 
 - Software requirements specification.
 - Development methodology.
 - System architecture.
-- Campaign design.
+- Campaign and gameplay design.
 - Technical implementation.
-- Enemy AI and difficulty management.
-- User interface design.
-- Legacy software modernization.
+- Enemy behaviour and difficulty management.
+- User interface and experience design.
+- Legacy project recovery.
 - Android deployment.
-- Software testing and validation.
-- Engineering challenges and solutions.
-- Conclusions and recommendations.
+- Testing evidence and limitations.
+- Technical challenges and conclusions.
 
-## Testing and Deployment
+**[Download the Full Technical Project Report (PDF)](Documentation/DARK_Operation_Redemption_Technical_Project_Report.pdf)**
 
-| Attribute | Details |
+## Testing and Validation
+
+| Item | Details |
 |---|---|
+| Physical device | Samsung Galaxy S22 Ultra |
 | Target platform | Android |
-| Physical testing device | Samsung Galaxy S22 Ultra |
-| Application launch | Demonstrated |
-| Interface functionality | Demonstrated |
-| Campaign progression | Observed |
-| Digital signature verification | Passed |
-| Comprehensive performance benchmarking | Not completed |
-| Controlled difficulty evaluation | Further validation required |
+| Development environment | Windows |
+| Engine | Unity 2017.4.38f1 |
+| Deployment | Android SDK and ADB |
+| Available evidence | Gameplay recording, device screenshots and development transcripts |
+
+Device captures demonstrate the main menu, difficulty selection, campaign progression, weapon inventory, gameplay HUD and pause interface.
+
+These observations do not establish exhaustive regression coverage, comparative AI performance or compatibility across all Android devices.
+
+## Repository Structure
+
+```text
+DARK-Operation-Redemption/
+├── Documentation/
+│   └── DARK_Operation_Redemption_Technical_Project_Report.pdf
+├── Media/
+│   └── Trailer_Preview.jpg
+├── Screenshots/
+│   ├── Gameplay/
+│   ├── Interface/
+│   └── Missions/
+├── Source/
+│   ├── Campaign/
+│   ├── Difficulty/
+│   ├── Editor/
+│   ├── Gameplay/
+│   ├── Interface/
+│   └── README.md
+├── THIRD_PARTY_NOTICES.md
+└── README.md
+```
 
 ## Project Status
 
-The application has been recovered, modernized, compiled and demonstrated on a physical Android device.
+| Component | Status |
+|---|---|
+| Legacy project recovery | Completed |
+| Mobile interface modernization | Implemented |
+| Campaign progression | Implemented |
+| Difficulty management | Implemented |
+| Android device demonstration | Completed |
+| Technical documentation | Published |
+| Selected custom source code | Published |
+| Cinematic gameplay trailer | Published |
+| Official project release | v1.0.0 |
 
-This repository serves as a technical portfolio and documentation showcase. Full redistribution of inherited frameworks, third-party assets and Android builds is subject to applicable licensing permissions.
+## Third-Party Acknowledgements
+
+The original project incorporates third-party frameworks and assets, including RFPSP and Control Freak 2.
+
+Their respective intellectual property rights and licensing terms remain applicable.
+
+Complete proprietary frameworks, game assets and executable builds are not distributed through this repository.
+
+[View Third-Party Notices](THIRD_PARTY_NOTICES.md)
+
+---
 
 ## Developer
 
 **Umar Shehzad**
 
-Software Engineering | Game Development | Mobile Application Development
+Software Engineering · Game Development · C# · Unity · Android
 
-## Acknowledgements
+[GitHub Profile](https://github.com/OmerShehzad)
 
-This project incorporates Unity technology and inherited third-party frameworks, including RFPSP and Control Freak 2.
+**DARK: Operation Redemption**
 
-Third-party assets and framework components remain subject to their respective ownership and licensing terms.
+Original Project Recovery and Modernization — December 2026
