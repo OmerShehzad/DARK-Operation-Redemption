@@ -216,5 +216,6 @@ The v1.0.0 portfolio release contains the original trailer and report; the main 
 **Umar Shehzad** — Software Engineering · Game Development · C# · Unity · Android
 
 [GitHub Profile](https://github.com/OmerShehzad)
+**Professional Portfolio:** [Umar Shehzad — Software Engineering & Data Science Portfolio](https://omershehzad.github.io/)
 
 Original Project Recovery and Modernization — December 2026
