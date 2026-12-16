@@ -1,0 +1,32 @@
+# Unity-generated directories (if accidentally copied into this portfolio)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Aa]ssets/
+/[Pp]roject[Ss]ettings/
+/[Pp]ackages/
+# IDE and OS artifacts
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+# Local builds and credentials
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+.env
+.env.*
+# Private review archives
+DARK_Source_Review.zip
+DARK_Complete_Script_Inventory.txt
